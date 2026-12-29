@@ -159,6 +159,7 @@
     "TOO_MANY_ATTEMPTS": "Too many attempts. Wait a little, then try again.",
     "INTERNAL": "Something went wrong on our side. Try again.",
     "OFFLINE": "No connection. Check the network and try again.",
+    "BROWSER_BLOCKED": "This browser blocks the direct connection that the game needs. Turn off extensions that block WebRTC, or open this page in another browser.",
     "WRONG_LOGIN": "The email or password is not correct.",
     "WRONG_PASSWORD": "The current password is not correct.",
     "LINK_INVALID": "This link was already used or has expired. Ask the owner for a new link.",

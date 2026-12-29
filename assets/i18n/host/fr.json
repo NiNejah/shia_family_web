@@ -12,7 +12,8 @@
     "changePassword": "Changer le mot de passe",
     "currentPassword": "Mot de passe actuel",
     "changePasswordHint": "Vos autres appareils seront déconnectés.",
-    "localData": "Les questions, les sessions et les résultats sont conservés uniquement dans ce navigateur. Effacer ses données les supprime. Exportez régulièrement vos questions."
+    "localData": "Les questions, les sessions et les résultats sont conservés uniquement dans ce navigateur. Effacer ses données les supprime. Exportez régulièrement vos questions.",
+    "storageBlocked": "Ce navigateur bloque les données de site : tout sera perdu si vous fermez ou rechargez la page. Autorisez les cookies et les données de ce site pour les conserver."
   },
   "menu": {
     "label": "Menu principal",
@@ -66,7 +67,10 @@
     "pause": "Mettre en pause",
     "resume": "Reprendre la partie",
     "lists": "Joueurs et questions",
-    "phonesBlocked": "Les téléphones ne peuvent pas rejoindre la partie pour le moment. Vérifiez la connexion internet de cet ordinateur. L’application réessaie sans arrêt."
+    "phonesBlocked": {
+      "offline": "Les téléphones ne peuvent pas rejoindre la partie pour le moment. Vérifiez la connexion internet de cet ordinateur. L’application réessaie sans arrêt.",
+      "browser": "Ce navigateur n’autorise pas les connexions directes (WebRTC) : les téléphones ne peuvent pas rejoindre la partie. Désactivez l’extension ou le réglage qui les bloque, ou animez la partie depuis un autre navigateur."
+    }
   },
   "rounds": {
     "heading": "Questions",

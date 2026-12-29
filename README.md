@@ -36,4 +36,8 @@ New and corrected rows then reach every host's library. Rows that you removed di
 
 - There are no accounts or passwords. Anyone who opens the site can host their own games, but nobody can see or control the games of another browser.
 - Phones find the host through the free public service of [PeerJS](https://peerjs.com), then talk to the host's browser directly. The service sees the room code and network addresses, not the questions or answers. It has no guarantee of being available.
+- To connect directly, browsers ask a public STUN server of Google or Cloudflare for their own network address.
 - Some company, school or mobile networks block direct connections. If phones cannot join, put them on the same Wi-Fi as the host.
+- The game works in current versions of Chrome, Edge, Firefox and Safari. Two settings limit it, most often in Firefox:
+  - An extension or setting that turns off WebRTC. Phones cannot join, and the app says why. Allow WebRTC for this site.
+  - Blocked cookies and site data. The game works, but everything is lost when the page closes, and the app warns about it.

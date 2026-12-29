@@ -159,6 +159,7 @@
     "TOO_MANY_ATTEMPTS": "Trop de tentatives. Patientez un peu, puis réessayez.",
     "INTERNAL": "Un problème est survenu de notre côté. Réessayez.",
     "OFFLINE": "Pas de connexion. Vérifiez le réseau et réessayez.",
+    "BROWSER_BLOCKED": "Ce navigateur bloque la connexion directe dont le jeu a besoin. Désactivez les extensions qui bloquent WebRTC, ou ouvrez cette page dans un autre navigateur.",
     "WRONG_LOGIN": "L’e-mail ou le mot de passe est incorrect.",
     "WRONG_PASSWORD": "Le mot de passe actuel est incorrect.",
     "LINK_INVALID": "Ce lien a déjà servi ou a expiré. Demandez un nouveau lien au propriétaire.",

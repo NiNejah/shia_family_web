@@ -12,7 +12,8 @@
     "changePassword": "Change password",
     "currentPassword": "Current password",
     "changePasswordHint": "Your other devices will be signed out.",
-    "localData": "Questions, sessions and results are kept only in this browser. Clearing its data deletes them. Export your questions regularly."
+    "localData": "Questions, sessions and results are kept only in this browser. Clearing its data deletes them. Export your questions regularly.",
+    "storageBlocked": "This browser blocks site data, so everything here is lost when you close or reload the page. Allow cookies and site data for this site to keep it."
   },
   "menu": {
     "label": "Main menu",
@@ -66,7 +67,10 @@
     "pause": "Pause the game",
     "resume": "Resume the game",
     "lists": "Players and questions",
-    "phonesBlocked": "Phones cannot join right now. Check this computer's internet connection. The app keeps trying."
+    "phonesBlocked": {
+      "offline": "Phones cannot join right now. Check this computer's internet connection. The app keeps trying.",
+      "browser": "This browser does not allow direct connections (WebRTC), so phones cannot join. Turn off extensions or settings that block it, or host the game in another browser."
+    }
   },
   "rounds": {
     "heading": "Questions",
