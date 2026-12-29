@@ -1,0 +1,218 @@
+{
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "accountHint": "The site owner creates host accounts. If you forgot your password, ask the owner for a new link.",
+    "setupText": "Choose a password for your account.",
+    "newPassword": "New password",
+    "passwordHint": "At least {{ min }} characters. Several words together work well.",
+    "savePassword": "Save password",
+    "displayName": "Display name",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "changePasswordHint": "Your other devices will be signed out.",
+    "localData": "Questions, sessions and results are kept only in this browser. Clearing its data deletes them. Export your questions regularly."
+  },
+  "menu": {
+    "label": "Main menu",
+    "signOut": "Sign out"
+  },
+  "sessions": {
+    "title": "Title",
+    "create": "Create session",
+    "empty": "No sessions yet. Enter a title to create your first one.",
+    "prepare": "Prepare",
+    "continue": "Continue",
+    "results": "Results",
+    "deleteHeading": "Delete this session?"
+  },
+  "prepare": {
+    "open": "Open the room",
+    "chosen": "Questions in this session",
+    "none": "Choose questions from the library, or open the room and add quick questions while you play.",
+    "reorder": "Reorder",
+    "reorderHint": "Drag a question by its handle, or select the handle and press the up or down arrow key.",
+    "moved": "Moved to position {{ position }} of {{ count }}."
+  },
+  "random": {
+    "heading": "Random questions",
+    "hint": "The app picks questions from the library that are not in this session yet.",
+    "count": "Number of questions",
+    "add": "Add random questions",
+    "added": "Questions added: {{ count }}",
+    "fewer": "Questions added: {{ count }}. The library has no others that match.",
+    "nothing": "No other questions match. Choose more categories, types or difficulties."
+  },
+  "lobby": {
+    "invite": "Invite players",
+    "copyLink": "Copy link",
+    "start": "Start the game",
+    "noPlayers": "Waiting for the first player…"
+  },
+  "players": {
+    "heading": "Players",
+    "manage": "Manage players",
+    "away": "Away",
+    "nickname": "Nickname",
+    "rename": "Rename",
+    "renameOne": "Rename {{ name }}",
+    "removeOne": "Remove {{ name }}",
+    "removeText": "This player leaves the game. They can join again if the room is unlocked."
+  },
+  "live": {
+    "lock": "Lock room",
+    "unlock": "Unlock room",
+    "pause": "Pause the game",
+    "resume": "Resume the game",
+    "lists": "Players and questions",
+    "phonesBlocked": "Phones cannot join right now. Check this computer's internet connection. The app keeps trying."
+  },
+  "rounds": {
+    "heading": "Questions",
+    "empty": "No prepared questions. Add a quick question to begin.",
+    "live": "Now"
+  },
+  "question": {
+    "position": "Question {{ number }} of {{ total }}",
+    "none": "Choose a question to continue, or add a quick question.",
+    "hostOnly": "(only you see this until it is revealed)",
+    "open": "Open buzzers",
+    "openAnswers": "Open answers",
+    "show": "Show question",
+    "close": "Close question",
+    "reveal": "Reveal answer",
+    "next": "Next question",
+    "correct": "Correct +{{ points }}",
+    "relance": "RELANCE",
+    "floor": "{{ name }} has the floor",
+    "noTime": "No time is left. RELANCE will add {{ seconds }} seconds.",
+    "buzzOrder": "Buzz order:",
+    "mediaFailed": "Screens that could not load the image or sound: {{ count }}. You can describe it aloud.",
+    "shortcuts": "Shortcuts: Space open, C correct, R relance, V reveal, N next, P pause or resume"
+  },
+  "timer": {
+    "pause": "Pause timer",
+    "resume": "Resume timer",
+    "add": "+{{ seconds }} s",
+    "reset": "Reset timer",
+    "set": "Set time"
+  },
+  "quick": {
+    "heading": "Quick question",
+    "hint": "Leave it empty if you will read the question aloud.",
+    "text": "Question (optional)",
+    "seconds": "Seconds",
+    "points": "Points"
+  },
+  "answers": {
+    "count": "{{ count }} of {{ total }} answered",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "correctOne": "Correct: {{ answer }}",
+    "incorrectOne": "Incorrect: {{ answer }}"
+  },
+  "score": {
+    "points": "Points",
+    "give": "Give points",
+    "take": "Take points",
+    "changeOne": "Change points: {{ name }}",
+    "changes": "Score changes",
+    "undo": "Undo",
+    "undoOne": "Undo: {{ name }} {{ points }}",
+    "undone": "Undone",
+    "showRanking": "Show ranking",
+    "hideRanking": "Hide ranking"
+  },
+  "podium": {
+    "next": "Reveal next place",
+    "skip": "Reveal all"
+  },
+  "end": {
+    "action": "END GAME",
+    "heading": "End the game?",
+    "text": "The scores become final and the game cannot continue.",
+    "confirm": "End the game now"
+  },
+  "settings": {
+    "heading": "Settings",
+    "teamMode": "Play in teams",
+    "relance": "After a wrong answer",
+    "timer": "Timer while a player answers",
+    "timerOptions": {
+      "pause": "Pause it",
+      "continue": "Keep running"
+    },
+    "expiry": "When time runs out",
+    "expiryOptions": {
+      "wait": "Wait for the host",
+      "reveal": "Reveal the answer"
+    },
+    "ranking": "Show the ranking to players"
+  },
+  "display": {
+    "heading": "Display",
+    "text": "Open the display in another window and put it on the big screen. It never shows answers before you reveal them.",
+    "open": "Open the display",
+    "connected": "Connected displays: {{ count }}",
+    "sound": "Play sound on",
+    "soundOn": {
+      "display": "The display",
+      "here": "This device",
+      "off": "No sound"
+    }
+  },
+  "teams": {
+    "heading": "Teams",
+    "name": "Team name",
+    "color": "Color",
+    "add": "Add team",
+    "editOne": "Edit {{ name }}",
+    "deleteOne": "Delete {{ name }}",
+    "deleteText": "Its players stay in the game without a team.",
+    "whoChooses": "Who chooses the teams",
+    "choosers": {
+      "player": "Players choose their team",
+      "host": "The host assigns teams"
+    },
+    "none": "No team"
+  },
+  "results": {
+    "delete": "Delete results",
+    "deleteText": "The session, nicknames and scores will be deleted. This cannot be undone.",
+    "deleteConfirm": "Delete permanently",
+    "ended": {
+      "host_timeout": "The game ended by itself because the host did not return.",
+      "owner": "The owner ended this game."
+    },
+    "verdicts": {
+      "correct": "correct",
+      "incorrect": "incorrect"
+    },
+    "buzzes": {
+      "won": "first",
+      "lost": "not first",
+      "rejected": "too late"
+    }
+  },
+  "accounts": {
+    "new": "New host",
+    "name": "Name",
+    "role": "Role",
+    "roles": {
+      "host": "Host",
+      "owner": "Owner"
+    },
+    "create": "Create account",
+    "link": "Setup link",
+    "linkText": "Send this link to the person. It is shown only once and works once.",
+    "newLink": "New link",
+    "waiting": "Password not chosen yet",
+    "disabled": "Disabled",
+    "disable": "Disable",
+    "enable": "Enable",
+    "disableHeading": "Disable the account of {{ name }}?",
+    "disableText": "This person is signed out at once and can no longer sign in. Their questions and sessions stay.",
+    "disableConfirm": "Disable account"
+  }
+}

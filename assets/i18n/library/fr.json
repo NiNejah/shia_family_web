@@ -1,0 +1,76 @@
+{
+  "fields": {
+    "text": "Question",
+    "type": "Type",
+    "language": "Langue",
+    "category": "Catégorie",
+    "difficulty": "Difficulté",
+    "choice": "Choix {{ letter }}",
+    "correct": "Bonne réponse",
+    "duration": "Durée (en secondes)",
+    "points": "Points",
+    "deduction": "Points retirés en cas d’erreur",
+    "scoring": "Points selon",
+    "notes": "Notes pour l’animateur",
+    "alt": "Description de l’image ou du son",
+    "media": "Image ou son"
+  },
+  "filters": {
+    "heading": "Filtrer les questions",
+    "search": "Rechercher",
+    "all": "Tout",
+    "author": "Auteur",
+    "everyone": "Tout le monde",
+    "me": "Mes questions"
+  },
+  "scoringModes": {
+    "fixed": "Montant fixe",
+    "speed": "Rapidité : les plus rapides gagnent plus"
+  },
+  "list": {
+    "new": "Nouvelle question",
+    "actions": "Actions",
+    "empty": "Aucune question pour l’instant. Créez la première ou importez un fichier CSV.",
+    "noMatch": "Aucune question ne correspond.",
+    "deleteHeading": "Supprimer cette question ?",
+    "deleteText": "Les parties préparées et les anciens résultats gardent leur copie."
+  },
+  "editor": {
+    "heading": "Question",
+    "readOnly": "Question écrite par {{ name }}. Copiez-la pour la modifier.",
+    "addChoice": "Ajouter un choix",
+    "removeChoice": "Retirer le choix {{ letter }}",
+    "typedHint": "Vous jugerez chaque réponse pendant la partie.",
+    "altHint": "À remplir avant de choisir le fichier. Il aide les personnes qui ne voient pas l’image ; n’y donnez pas la réponse.",
+    "mediaHint": "Image JPEG, PNG ou WebP, ou son MP3 ou M4A.",
+    "removeMedia": "Retirer le fichier"
+  },
+  "categories": {
+    "new": "Nouvelle catégorie",
+    "name": "Nom de la catégorie",
+    "count": "Questions : {{ count }}",
+    "rename": "Renommer",
+    "deleteHeading": "Supprimer cette catégorie ?",
+    "deleteText": "Cette catégorie ne contient aucune question.",
+    "inUse": "Cette catégorie contient des questions. Choisissez où les déplacer.",
+    "moveTo": "Déplacer ses questions vers"
+  },
+  "transfer": {
+    "heading": "Importer et exporter",
+    "export": "Exporter",
+    "exportText": "Téléchargez les questions affichées dans la liste en fichier CSV, lisible dans Excel.",
+    "noMedia": "Les images et les sons ne sont pas inclus.",
+    "download": "Télécharger le CSV",
+    "importHeading": "Importer",
+    "file": "Fichier CSV",
+    "skipped": "Lignes qui ne seront pas importées",
+    "row": "Ligne {{ row }},",
+    "codes": {
+      "MISSING": "Valeur manquante",
+      "INVALID": "Valeur non valide",
+      "UNKNOWN": "Valeur inconnue"
+    },
+    "import": "Importer {{ count }}",
+    "done": "Questions importées : {{ count }}"
+  }
+}

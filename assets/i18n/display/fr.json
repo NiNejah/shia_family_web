@@ -1,0 +1,10 @@
+{
+  "heading": "Écran public",
+  "start": "Démarrer l’affichage",
+  "startHint": "Placez cette fenêtre sur le grand écran. Le démarrage autorise le son et le plein écran.",
+  "joinAt": "Scannez le code, ou ouvrez cette adresse et saisissez le code",
+  "players": "Joueurs : {{ count }}",
+  "getReady": "Préparez-vous…",
+  "answered": "Réponses reçues : {{ count }}",
+  "hostLost": "En attente du retour de l’animateur"
+}

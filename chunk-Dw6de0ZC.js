@@ -1,0 +1,1 @@
+var t=r=>String.fromCharCode(65+r);export{t};

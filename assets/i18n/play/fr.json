@@ -1,0 +1,35 @@
+{
+  "enter": {
+    "heading": "Rejoindre une partie",
+    "host": "Vous êtes animateur ? Ouvrez la page de l’animateur"
+  },
+  "join": {
+    "nickname": "Votre pseudo",
+    "action": "Rejoindre",
+    "notice": "Votre pseudo est conservé avec les résultats de la partie jusqu’à leur suppression par l’animateur.",
+    "continueAs": "Continuer en tant que {{ name }}",
+    "otherCode": "Saisir un autre code"
+  },
+  "lobby": {
+    "ready": "Vous êtes dans la partie !",
+    "wait": "L’animateur va bientôt lancer la partie.",
+    "nextQuestion": "Préparez-vous pour la prochaine question."
+  },
+  "hostLost": "L’animateur est déconnecté. Votre score est conservé et la partie reprendra à son retour.",
+  "stopped": {
+    "removed": "Vous n’êtes plus dans cette partie.",
+    "replaced": "La partie est ouverte dans un autre onglet ou appareil.",
+    "refused": "Votre place dans cette partie est introuvable. Rejoignez-la avec le code de la salle.",
+    "useHere": "Continuer ici"
+  },
+  "answers": {
+    "yours": "Votre réponse",
+    "send": "Envoyer",
+    "sent": "Réponse envoyée",
+    "right": "Bonne réponse !",
+    "wrong": "Pas cette fois"
+  },
+  "final": {
+    "watch": "Regardez l’écran pour découvrir les gagnants."
+  }
+}

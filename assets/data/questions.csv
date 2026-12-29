@@ -1,0 +1,13 @@
+language,type,category,difficulty,text,choice_1,choice_2,choice_3,choice_4,choice_5,choice_6,correct,duration_seconds,points,deduction,scoring_mode,host_notes
+ar,choice,geography,easy,ما أكبر قارة في العالم من حيث المساحة؟,أفريقيا,آسيا,أوروبا,أمريكا الجنوبية,,,2,20,10,0,fixed,
+ar,true_false,science,easy,الشمس نجم.,,,,,,,true,15,10,0,fixed,الشمس أقرب نجم إلى الأرض.
+ar,choice,science,medium,ما الكوكب الأقرب إلى الشمس؟,الزهرة,المريخ,عطارد,الأرض,,,3,20,10,0,fixed,
+ar,buzzer,geography,easy,ما عاصمة العراق؟,,,,,,,بغداد,20,10,0,fixed,
+fr,choice,geography,easy,Quel est le plus grand océan du monde ?,Atlantique,Indien,Pacifique,Arctique,,,3,20,10,0,fixed,
+fr,true_false,science,medium,L’eau pure bout à 100 °C au niveau de la mer.,,,,,,,true,15,10,0,fixed,
+fr,typed,geography,easy,Quelle est la capitale de l’Italie ?,,,,,,,Rome,30,10,0,fixed,
+fr,buzzer,general_knowledge,easy,Combien de jours compte une année bissextile ?,,,,,,,366,20,10,0,fixed,
+en,choice,science,easy,Which planet is the largest in the solar system?,Saturn,Jupiter,Neptune,Earth,,,2,20,10,0,fixed,
+en,true_false,general_knowledge,easy,A triangle has four sides.,,,,,,,false,15,10,0,fixed,It has three.
+en,typed,science,medium,What is the chemical symbol for gold?,,,,,,,Au,30,10,0,fixed,
+en,buzzer,geography,medium,Which country has the city of Kyoto?,,,,,,,Japan,20,10,0,fixed,

@@ -1,0 +1,191 @@
+{
+  "language": "Langue",
+  "loading": "Chargement…",
+  "saved": "Enregistré",
+  "copied": "Copié",
+  "timer": "Temps restant",
+  "theme": {
+    "light": "Mode clair",
+    "dark": "Mode sombre"
+  },
+  "actions": {
+    "add": "Ajouter",
+    "back": "Retour",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "continue": "Continuer",
+    "copy": "Copier",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "more": "Afficher plus",
+    "remove": "Retirer",
+    "save": "Enregistrer",
+    "view": "Voir"
+  },
+  "connection": {
+    "offline": "Connexion perdue. Reconnexion en cours…"
+  },
+  "titles": {
+    "enterCode": "Rejoindre une partie",
+    "join": "Rejoindre une partie",
+    "play": "Partie",
+    "display": "Écran public",
+    "signIn": "Connexion",
+    "setup": "Choisir un mot de passe",
+    "notFound": "Page introuvable",
+    "live": "Animation de la partie",
+    "sessions": "Mes parties",
+    "prepare": "Préparer la partie",
+    "results": "Résultats",
+    "library": "Bibliothèque de questions",
+    "categories": "Catégories",
+    "account": "Mon compte",
+    "accounts": "Comptes des animateurs",
+    "allSessions": "Toutes les parties"
+  },
+  "notFound": {
+    "text": "Il n’y a pas de page à cette adresse.",
+    "action": "Saisir un code de salle"
+  },
+  "room": {
+    "code": "Code de la salle",
+    "label": "Salle",
+    "codeIncomplete": "Le code contient six chiffres.",
+    "qr": "Code QR pour rejoindre la partie"
+  },
+  "team": {
+    "choose": "Choisissez votre équipe"
+  },
+  "buzzer": {
+    "waiting": "Patientez",
+    "ready": "BUZZ !",
+    "sent": "Envoyé",
+    "yours": "À vous ! Répondez",
+    "blocked": "{{ name }} répond",
+    "penalty": "Attendez avant de réessayer",
+    "excluded": "Vous ne pouvez plus répondre à cette question",
+    "timeUp": "Temps écoulé",
+    "paused": "La partie est en pause"
+  },
+  "question": {
+    "number": "Question {{ number }}",
+    "spoken": "Écoutez l’animateur",
+    "audio": "Son de la question",
+    "mediaFailed": "L’image ou le son n’a pas pu être chargé.",
+    "answer": "Bonne réponse :"
+  },
+  "answers": {
+    "true": "Vrai",
+    "false": "Faux"
+  },
+  "podium": {
+    "gameOver": "Partie terminée",
+    "winners": "Les gagnants"
+  },
+  "score": {
+    "points": "points",
+    "rank": "{{ rank }}e sur {{ of }}",
+    "ranking": "Classement"
+  },
+  "outcomes": {
+    "correct": "Bonne réponse",
+    "unanswered": "Sans bonne réponse",
+    "skipped": "Passée"
+  },
+  "relanceRules": {
+    "none": "Peut réessayer",
+    "penalty": "Attend 5 secondes",
+    "exclude": "Éliminé pour cette question"
+  },
+  "roundStatuses": {
+    "pending": "Pas commencée",
+    "ready": "Prête",
+    "open": "Ouverte",
+    "floor": "Un joueur répond",
+    "closed": "Fermée",
+    "revealed": "Réponse affichée"
+  },
+  "sessionStatuses": {
+    "draft": "Brouillon",
+    "lobby": "Salle d’attente",
+    "running": "En cours",
+    "paused": "En pause",
+    "finished": "Terminée"
+  },
+  "scoreReasons": {
+    "correct": "Bonne réponse",
+    "incorrect": "Mauvaise réponse",
+    "bonus": "Bonus",
+    "penalty": "Pénalité",
+    "manual": "Correction manuelle",
+    "undo": "Annulation"
+  },
+  "questionTypes": {
+    "buzzer": "Buzzer",
+    "choice": "Choix multiple",
+    "true_false": "Vrai ou faux",
+    "typed": "Réponse écrite"
+  },
+  "difficulties": {
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile"
+  },
+  "colors": {
+    "blue": "Bleu",
+    "gold": "Or",
+    "green": "Vert",
+    "red": "Rouge",
+    "purple": "Violet",
+    "teal": "Turquoise"
+  },
+  "categories": {
+    "sports": "Sports",
+    "cinema_tv": "Cinéma et télévision",
+    "music": "Musique",
+    "general_knowledge": "Culture générale",
+    "history": "Histoire",
+    "geography": "Géographie",
+    "science": "Sciences",
+    "religion": "Religion"
+  },
+  "errors": {
+    "INVALID": "Vérifiez cette valeur.",
+    "NOT_ALLOWED": "Vous n’avez pas le droit de faire cela.",
+    "NOT_SIGNED_IN": "Connectez-vous pour continuer.",
+    "NOT_FOUND": "Cet élément n’existe plus.",
+    "CONFLICT": "Quelqu’un d’autre a modifié cet élément. Fermez puis rouvrez pour voir la dernière version.",
+    "TOO_LARGE": "Le fichier est trop volumineux.",
+    "TOO_MANY_ATTEMPTS": "Trop de tentatives. Patientez un peu, puis réessayez.",
+    "INTERNAL": "Un problème est survenu de notre côté. Réessayez.",
+    "OFFLINE": "Pas de connexion. Vérifiez le réseau et réessayez.",
+    "WRONG_LOGIN": "L’e-mail ou le mot de passe est incorrect.",
+    "WRONG_PASSWORD": "Le mot de passe actuel est incorrect.",
+    "LINK_INVALID": "Ce lien a déjà servi ou a expiré. Demandez un nouveau lien au propriétaire.",
+    "EMAIL_TAKEN": "Un compte utilise déjà cet e-mail.",
+    "LAST_OWNER": "Il doit rester au moins un propriétaire actif.",
+    "NAME_TAKEN": "Ce nom est déjà utilisé.",
+    "CATEGORY_IN_USE": "Cette catégorie contient des questions. Déplacez-les d’abord.",
+    "MEDIA_TYPE": "Utilisez une image JPEG, PNG ou WebP, ou un son MP3 ou M4A.",
+    "CSV_INVALID": "Impossible de lire ce fichier. Utilisez un CSV avec les mêmes colonnes que l’export.",
+    "ROOM_NOT_FOUND": "Aucune salle ouverte avec ce code.",
+    "ROOM_LOCKED": "Cette salle est verrouillée. Demandez à l’animateur de l’ouvrir.",
+    "ROOM_FULL": "Cette salle est complète.",
+    "NICKNAME_TAKEN": "Ce pseudo est déjà pris dans cette salle. Choisissez-en un autre.",
+    "NICKNAME_INVALID": "Saisissez un pseudo de 1 à 20 caractères.",
+    "TOO_MANY_DISPLAYS": "Cette salle a déjà 5 écrans. Fermez-en un d’abord.",
+    "STALE_STATE": "La partie a changé entre-temps. Vérifiez l’écran et réessayez.",
+    "NOT_VALID_NOW": "Ce n’est pas possible maintenant.",
+    "NO_PLAYERS": "Il faut au moins un joueur pour commencer.",
+    "GAME_FINISHED": "Cette partie est terminée.",
+    "NOT_OPEN": "La question n’est pas ouverte.",
+    "STALE_OPENING": "Cet essai est terminé.",
+    "PENALTY": "Attendez la fin de la pénalité.",
+    "EXCLUDED": "Vous ne pouvez plus répondre à cette question.",
+    "NOT_ELIGIBLE": "Vous pourrez jouer à partir de la prochaine question.",
+    "ALREADY_ANSWERED": "Vous avez déjà répondu.",
+    "NEEDS_TIME": "Il ne reste plus de temps. Ajoutez-en d’abord.",
+    "ALREADY_UNDONE": "Ce changement a déjà été annulé.",
+    "TEAM_HAS_POINTS": "Une équipe qui a des points ne peut pas être supprimée."
+  }
+}

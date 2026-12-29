@@ -1,0 +1,218 @@
+{
+  "auth": {
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "accountHint": "Les comptes sont créés par le propriétaire du site. Mot de passe oublié ? Demandez-lui un nouveau lien.",
+    "setupText": "Choisissez un mot de passe pour votre compte.",
+    "newPassword": "Nouveau mot de passe",
+    "passwordHint": "Au moins {{ min }} caractères. Plusieurs mots à la suite conviennent bien.",
+    "savePassword": "Enregistrer le mot de passe",
+    "displayName": "Nom affiché",
+    "changePassword": "Changer le mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "changePasswordHint": "Vos autres appareils seront déconnectés.",
+    "localData": "Les questions, les sessions et les résultats sont conservés uniquement dans ce navigateur. Effacer ses données les supprime. Exportez régulièrement vos questions."
+  },
+  "menu": {
+    "label": "Menu principal",
+    "signOut": "Se déconnecter"
+  },
+  "sessions": {
+    "title": "Titre",
+    "create": "Créer la partie",
+    "empty": "Aucune partie pour l’instant. Saisissez un titre pour créer la première.",
+    "prepare": "Préparer",
+    "continue": "Reprendre",
+    "results": "Résultats",
+    "deleteHeading": "Supprimer cette partie ?"
+  },
+  "prepare": {
+    "open": "Ouvrir la salle",
+    "chosen": "Questions de la partie",
+    "none": "Choisissez des questions dans la bibliothèque, ou ouvrez la salle et ajoutez des questions rapides pendant la partie.",
+    "reorder": "Réordonner",
+    "reorderHint": "Faites glisser une question par sa poignée, ou sélectionnez la poignée et appuyez sur la flèche haut ou bas.",
+    "moved": "Déplacée en position {{ position }} sur {{ count }}."
+  },
+  "random": {
+    "heading": "Questions au hasard",
+    "hint": "L’application choisit dans la bibliothèque des questions qui ne sont pas encore dans cette partie.",
+    "count": "Nombre de questions",
+    "add": "Ajouter des questions au hasard",
+    "added": "Questions ajoutées : {{ count }}",
+    "fewer": "Questions ajoutées : {{ count }}. La bibliothèque n’en contient pas d’autres qui correspondent.",
+    "nothing": "Aucune autre question ne correspond. Choisissez plus de catégories, de types ou de difficultés."
+  },
+  "lobby": {
+    "invite": "Inviter les joueurs",
+    "copyLink": "Copier le lien",
+    "start": "Lancer la partie",
+    "noPlayers": "En attente du premier joueur…"
+  },
+  "players": {
+    "heading": "Joueurs",
+    "manage": "Gérer les joueurs",
+    "away": "Absent",
+    "nickname": "Pseudo",
+    "rename": "Renommer",
+    "renameOne": "Renommer {{ name }}",
+    "removeOne": "Retirer {{ name }}",
+    "removeText": "Ce joueur quittera la partie. Il pourra revenir si la salle est ouverte."
+  },
+  "live": {
+    "lock": "Verrouiller la salle",
+    "unlock": "Déverrouiller la salle",
+    "pause": "Mettre en pause",
+    "resume": "Reprendre la partie",
+    "lists": "Joueurs et questions",
+    "phonesBlocked": "Les téléphones ne peuvent pas rejoindre la partie pour le moment. Vérifiez la connexion internet de cet ordinateur. L’application réessaie sans arrêt."
+  },
+  "rounds": {
+    "heading": "Questions",
+    "empty": "Aucune question préparée. Ajoutez une question rapide pour commencer.",
+    "live": "En cours"
+  },
+  "question": {
+    "position": "Question {{ number }} sur {{ total }}",
+    "none": "Choisissez une question pour continuer, ou ajoutez une question rapide.",
+    "hostOnly": "(visible par vous seul jusqu’à son affichage)",
+    "open": "Ouvrir les buzzers",
+    "openAnswers": "Ouvrir les réponses",
+    "show": "Afficher la question",
+    "close": "Fermer la question",
+    "reveal": "Afficher la réponse",
+    "next": "Question suivante",
+    "correct": "Correct +{{ points }}",
+    "relance": "RELANCE",
+    "floor": "{{ name }} a la main",
+    "noTime": "Il ne reste plus de temps. RELANCE ajoutera {{ seconds }} secondes.",
+    "buzzOrder": "Ordre des buzz :",
+    "mediaFailed": "Écrans n’ayant pas pu charger l’image ou le son : {{ count }}. Vous pouvez le décrire à voix haute.",
+    "shortcuts": "Raccourcis : Espace ouvrir, C correct, R relance, V réponse, N suivante, P pause ou reprise"
+  },
+  "timer": {
+    "pause": "Arrêter le chrono",
+    "resume": "Relancer le chrono",
+    "add": "+{{ seconds }} s",
+    "reset": "Réinitialiser le chrono",
+    "set": "Régler le temps"
+  },
+  "quick": {
+    "heading": "Question rapide",
+    "hint": "Laissez vide si vous lisez la question à voix haute.",
+    "text": "Question (facultatif)",
+    "seconds": "Secondes",
+    "points": "Points"
+  },
+  "answers": {
+    "count": "{{ count }} réponses sur {{ total }}",
+    "correct": "Correcte",
+    "incorrect": "Incorrecte",
+    "correctOne": "Correcte : {{ answer }}",
+    "incorrectOne": "Incorrecte : {{ answer }}"
+  },
+  "score": {
+    "points": "Points",
+    "give": "Donner des points",
+    "take": "Retirer des points",
+    "changeOne": "Modifier les points : {{ name }}",
+    "changes": "Changements de score",
+    "undo": "Annuler",
+    "undoOne": "Annuler : {{ name }} {{ points }}",
+    "undone": "Annulé",
+    "showRanking": "Afficher le classement",
+    "hideRanking": "Masquer le classement"
+  },
+  "podium": {
+    "next": "Révéler la place suivante",
+    "skip": "Tout révéler"
+  },
+  "end": {
+    "action": "TERMINER LA PARTIE",
+    "heading": "Terminer la partie ?",
+    "text": "Les scores deviennent définitifs et la partie ne pourra pas reprendre.",
+    "confirm": "Terminer maintenant"
+  },
+  "settings": {
+    "heading": "Réglages",
+    "teamMode": "Jouer en équipes",
+    "relance": "Après une mauvaise réponse",
+    "timer": "Chrono pendant qu’un joueur répond",
+    "timerOptions": {
+      "pause": "Le mettre en pause",
+      "continue": "Le laisser tourner"
+    },
+    "expiry": "Quand le temps est écoulé",
+    "expiryOptions": {
+      "wait": "Attendre l’animateur",
+      "reveal": "Afficher la réponse"
+    },
+    "ranking": "Montrer le classement aux joueurs"
+  },
+  "display": {
+    "heading": "Écran public",
+    "text": "Ouvrez l’écran public dans une autre fenêtre et placez-la sur le grand écran. Les réponses n’y apparaissent pas avant leur révélation.",
+    "open": "Ouvrir l’écran public",
+    "connected": "Écrans connectés : {{ count }}",
+    "sound": "Jouer le son sur",
+    "soundOn": {
+      "display": "L’écran public",
+      "here": "Cet appareil",
+      "off": "Aucun son"
+    }
+  },
+  "teams": {
+    "heading": "Équipes",
+    "name": "Nom de l’équipe",
+    "color": "Couleur",
+    "add": "Ajouter l’équipe",
+    "editOne": "Modifier {{ name }}",
+    "deleteOne": "Supprimer {{ name }}",
+    "deleteText": "Ses joueurs restent dans la partie, sans équipe.",
+    "whoChooses": "Qui choisit les équipes",
+    "choosers": {
+      "player": "Les joueurs choisissent leur équipe",
+      "host": "L’animateur répartit les équipes"
+    },
+    "none": "Sans équipe"
+  },
+  "results": {
+    "delete": "Supprimer les résultats",
+    "deleteText": "La partie, les pseudos et les scores seront supprimés. Cette action est irréversible.",
+    "deleteConfirm": "Supprimer définitivement",
+    "ended": {
+      "host_timeout": "La partie s’est terminée seule car l’animateur n’est pas revenu.",
+      "owner": "Le propriétaire a terminé cette partie."
+    },
+    "verdicts": {
+      "correct": "correct",
+      "incorrect": "incorrect"
+    },
+    "buzzes": {
+      "won": "premier",
+      "lost": "pas premier",
+      "rejected": "trop tard"
+    }
+  },
+  "accounts": {
+    "new": "Nouvel animateur",
+    "name": "Nom",
+    "role": "Rôle",
+    "roles": {
+      "host": "Animateur",
+      "owner": "Propriétaire"
+    },
+    "create": "Créer le compte",
+    "link": "Lien de configuration",
+    "linkText": "Envoyez ce lien à la personne concernée. Il n’est affiché qu’une seule fois et ne sert qu’une fois.",
+    "newLink": "Nouveau lien",
+    "waiting": "Mot de passe à choisir",
+    "disabled": "Désactivé",
+    "disable": "Désactiver",
+    "enable": "Activer",
+    "disableHeading": "Désactiver le compte de {{ name }} ?",
+    "disableText": "Cette personne sera déconnectée et ne pourra plus se connecter. Ses questions et ses parties sont conservées.",
+    "disableConfirm": "Désactiver le compte"
+  }
+}
