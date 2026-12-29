@@ -1,0 +1,191 @@
+{
+  "language": "Language",
+  "loading": "Loading…",
+  "saved": "Saved",
+  "copied": "Copied",
+  "timer": "Time left",
+  "theme": {
+    "light": "Light mode",
+    "dark": "Dark mode"
+  },
+  "actions": {
+    "add": "Add",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "copy": "Copy",
+    "delete": "Delete",
+    "edit": "Edit",
+    "more": "Show more",
+    "remove": "Remove",
+    "save": "Save",
+    "view": "View"
+  },
+  "connection": {
+    "offline": "Connection lost. Reconnecting…"
+  },
+  "titles": {
+    "enterCode": "Join a game",
+    "join": "Join a game",
+    "play": "Game",
+    "display": "Display",
+    "signIn": "Sign in",
+    "setup": "Choose a password",
+    "notFound": "Page not found",
+    "live": "Run the game",
+    "sessions": "My sessions",
+    "prepare": "Prepare the session",
+    "results": "Results",
+    "library": "Question library",
+    "categories": "Categories",
+    "account": "My account",
+    "accounts": "Host accounts",
+    "allSessions": "All sessions"
+  },
+  "notFound": {
+    "text": "There is no page at this address.",
+    "action": "Enter a room code"
+  },
+  "room": {
+    "code": "Room code",
+    "label": "Room",
+    "codeIncomplete": "The code has six digits.",
+    "qr": "QR code to join the game"
+  },
+  "team": {
+    "choose": "Choose your team"
+  },
+  "buzzer": {
+    "waiting": "Wait",
+    "ready": "BUZZ!",
+    "sent": "Sent",
+    "yours": "Your turn! Answer now",
+    "blocked": "{{ name }} is answering",
+    "penalty": "Wait before trying again",
+    "excluded": "Out for this question",
+    "timeUp": "Time's up",
+    "paused": "Game paused"
+  },
+  "question": {
+    "number": "Question {{ number }}",
+    "spoken": "Listen to the host",
+    "audio": "Question sound",
+    "mediaFailed": "The image or sound could not be loaded.",
+    "answer": "Correct answer:"
+  },
+  "answers": {
+    "true": "True",
+    "false": "False"
+  },
+  "podium": {
+    "gameOver": "Game over",
+    "winners": "The winners"
+  },
+  "score": {
+    "points": "points",
+    "rank": "Place {{ rank }} of {{ of }}",
+    "ranking": "Ranking"
+  },
+  "outcomes": {
+    "correct": "Answered correctly",
+    "unanswered": "Not answered",
+    "skipped": "Skipped"
+  },
+  "relanceRules": {
+    "none": "Can try again",
+    "penalty": "Waits 5 seconds",
+    "exclude": "Out for this question"
+  },
+  "roundStatuses": {
+    "pending": "Not started",
+    "ready": "Ready",
+    "open": "Open",
+    "floor": "Player answering",
+    "closed": "Closed",
+    "revealed": "Answer revealed"
+  },
+  "sessionStatuses": {
+    "draft": "Draft",
+    "lobby": "Lobby",
+    "running": "Running",
+    "paused": "Paused",
+    "finished": "Finished"
+  },
+  "scoreReasons": {
+    "correct": "Correct answer",
+    "incorrect": "Incorrect answer",
+    "bonus": "Bonus",
+    "penalty": "Penalty",
+    "manual": "Manual change",
+    "undo": "Undo"
+  },
+  "questionTypes": {
+    "buzzer": "Buzzer",
+    "choice": "Multiple choice",
+    "true_false": "True or false",
+    "typed": "Typed answer"
+  },
+  "difficulties": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "colors": {
+    "blue": "Blue",
+    "gold": "Gold",
+    "green": "Green",
+    "red": "Red",
+    "purple": "Purple",
+    "teal": "Teal"
+  },
+  "categories": {
+    "sports": "Sports",
+    "cinema_tv": "Cinema and TV",
+    "music": "Music",
+    "general_knowledge": "General knowledge",
+    "history": "History",
+    "geography": "Geography",
+    "science": "Science",
+    "religion": "Religion"
+  },
+  "errors": {
+    "INVALID": "Check this value.",
+    "NOT_ALLOWED": "You are not allowed to do this.",
+    "NOT_SIGNED_IN": "Sign in to continue.",
+    "NOT_FOUND": "This no longer exists.",
+    "CONFLICT": "Changed by someone else in the meantime. Close and open it again to see the latest version.",
+    "TOO_LARGE": "The file is too large.",
+    "TOO_MANY_ATTEMPTS": "Too many attempts. Wait a little, then try again.",
+    "INTERNAL": "Something went wrong on our side. Try again.",
+    "OFFLINE": "No connection. Check the network and try again.",
+    "WRONG_LOGIN": "The email or password is not correct.",
+    "WRONG_PASSWORD": "The current password is not correct.",
+    "LINK_INVALID": "This link was already used or has expired. Ask the owner for a new link.",
+    "EMAIL_TAKEN": "An account already uses this email.",
+    "LAST_OWNER": "At least one active owner must remain.",
+    "NAME_TAKEN": "This name is already used.",
+    "CATEGORY_IN_USE": "This category has questions. Move them to another category first.",
+    "MEDIA_TYPE": "Use a JPEG, PNG or WebP image, or an MP3 or M4A sound.",
+    "CSV_INVALID": "This file cannot be read. Use a CSV file with the same columns as an export.",
+    "ROOM_NOT_FOUND": "No open room has this code.",
+    "ROOM_LOCKED": "This room is locked. Ask the host to unlock it.",
+    "ROOM_FULL": "This room is full.",
+    "NICKNAME_TAKEN": "This nickname is already used in this room. Choose another one.",
+    "NICKNAME_INVALID": "Enter a nickname of 1 to 20 characters.",
+    "TOO_MANY_DISPLAYS": "This room already has 5 displays. Close one first.",
+    "STALE_STATE": "The game changed before this arrived. Check the screen and try again.",
+    "NOT_VALID_NOW": "This is not possible right now.",
+    "NO_PLAYERS": "At least one player is needed to start.",
+    "GAME_FINISHED": "This game has finished.",
+    "NOT_OPEN": "The question is not open.",
+    "STALE_OPENING": "That try is over.",
+    "PENALTY": "Wait for your penalty to end.",
+    "EXCLUDED": "You are out for this question.",
+    "NOT_ELIGIBLE": "You can play from the next question.",
+    "ALREADY_ANSWERED": "You have already answered.",
+    "NEEDS_TIME": "There is no time left. Add some time first.",
+    "ALREADY_UNDONE": "This change was already undone.",
+    "TEAM_HAS_POINTS": "A team that has points cannot be deleted."
+  }
+}

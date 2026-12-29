@@ -1,0 +1,35 @@
+{
+  "enter": {
+    "heading": "Join a game",
+    "host": "Are you a host? Sign in"
+  },
+  "join": {
+    "nickname": "Your nickname",
+    "action": "Join",
+    "notice": "Your nickname is kept with the game results until the host deletes them.",
+    "continueAs": "Continue as {{ name }}",
+    "otherCode": "Enter another code"
+  },
+  "lobby": {
+    "ready": "You’re in!",
+    "wait": "The host will start the game soon.",
+    "nextQuestion": "Get ready for the next question."
+  },
+  "hostLost": "The host lost connection. Your score is safe, and the game continues when the host returns.",
+  "stopped": {
+    "removed": "You are no longer in this game.",
+    "replaced": "The game is open in another tab or device.",
+    "refused": "Your place in this game was not found. Join again with the room code.",
+    "useHere": "Continue here"
+  },
+  "answers": {
+    "yours": "Your answer",
+    "send": "Send",
+    "sent": "Answer sent",
+    "right": "Correct!",
+    "wrong": "Not this time"
+  },
+  "final": {
+    "watch": "Watch the screen to see the winners."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@quiz/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "db:generate": "drizzle-kit generate",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:load": "tsx tests/load/run.ts buzzer && tsx tests/load/run.ts rooms"
+  },
+  "dependencies": {
+    "@fastify/compress": "^9.4.3",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/static": "^11.0.0",
+    "@node-rs/argon2": "^2.2.2",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "drizzle-orm": "^0.45.4",
+    "fastify": "^5.12.10",
+    "file-type": "^22.4.0",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "^12.2.4",
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11",
+    "esbuild": "^0.28.2",
+    "socket.io-client": "^4.8.4",
+    "testcontainers": "^12.2.4",
+    "tsx": "^4.23.16"
+  }
+}

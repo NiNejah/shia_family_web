@@ -1,0 +1,76 @@
+{
+  "fields": {
+    "text": "Question",
+    "type": "Type",
+    "language": "Language",
+    "category": "Category",
+    "difficulty": "Difficulty",
+    "choice": "Choice {{ letter }}",
+    "correct": "Correct answer",
+    "duration": "Time (seconds)",
+    "points": "Points",
+    "deduction": "Points lost when wrong",
+    "scoring": "Points by",
+    "notes": "Notes for the host",
+    "alt": "Description of the image or sound",
+    "media": "Image or sound"
+  },
+  "filters": {
+    "heading": "Filter questions",
+    "search": "Search",
+    "all": "All",
+    "author": "Author",
+    "everyone": "Everyone",
+    "me": "My questions"
+  },
+  "scoringModes": {
+    "fixed": "Fixed amount",
+    "speed": "Speed: faster answers earn more"
+  },
+  "list": {
+    "new": "New question",
+    "actions": "Actions",
+    "empty": "No questions yet. Create the first one or import a CSV file.",
+    "noMatch": "No questions match these filters.",
+    "deleteHeading": "Delete this question?",
+    "deleteText": "Prepared sessions and past results keep their own copy."
+  },
+  "editor": {
+    "heading": "Question",
+    "readOnly": "Written by {{ name }}. Make a copy to change it.",
+    "addChoice": "Add a choice",
+    "removeChoice": "Remove choice {{ letter }}",
+    "typedHint": "You judge each answer yourself during the game.",
+    "altHint": "Fill this in before you choose the file. It helps people who cannot see the image, so do not give away the answer.",
+    "mediaHint": "JPEG, PNG or WebP image, or MP3 or M4A sound.",
+    "removeMedia": "Remove file"
+  },
+  "categories": {
+    "new": "New category",
+    "name": "Category name",
+    "count": "Questions: {{ count }}",
+    "rename": "Rename",
+    "deleteHeading": "Delete this category?",
+    "deleteText": "This category has no questions.",
+    "inUse": "This category has questions. Choose where they should go.",
+    "moveTo": "Move its questions to"
+  },
+  "transfer": {
+    "heading": "Import and export",
+    "export": "Export",
+    "exportText": "Download the questions shown in the list as a CSV file that opens in Excel.",
+    "noMedia": "Images and sounds are not included.",
+    "download": "Download CSV",
+    "importHeading": "Import",
+    "file": "CSV file",
+    "skipped": "Rows that will not be imported",
+    "row": "Row {{ row }},",
+    "codes": {
+      "MISSING": "Missing value",
+      "INVALID": "Invalid value",
+      "UNKNOWN": "Unknown value"
+    },
+    "import": "Import {{ count }}",
+    "done": "Questions imported: {{ count }}"
+  }
+}

@@ -1,0 +1,5 @@
+.git
+.env*
+*.dump
+media-backup
+*.md

@@ -1,0 +1,10 @@
+{
+  "heading": "Display",
+  "start": "Start display",
+  "startHint": "Put this window on the big screen. Starting allows sound and full screen.",
+  "joinAt": "Scan the code, or open this address and enter the room code",
+  "players": "Players: {{ count }}",
+  "getReady": "Get ready…",
+  "answered": "Answers received: {{ count }}",
+  "hostLost": "Waiting for the host to return"
+}

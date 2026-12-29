@@ -1,0 +1,39 @@
+{
+  "name": "shia_family",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "workspaces": [
+    "shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
+    "build": "npm run build -w web && npm run build -w server",
+    "release": "npm run build && node scripts/release.mjs",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w server && npm run typecheck -w web",
+    "lint": "eslint . && stylelint \"web/src/**/*.css\" && prettier --check .",
+    "format": "prettier --write .",
+    "test:unit": "npm run test:unit -w shared && npm run test:unit -w server && npm run test -w web",
+    "test:integration": "npm run test:integration -w server",
+    "test:load": "npm run test:load -w server"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.28.2"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "angular-eslint": "^22.9.0",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.78.0",
+    "vitest": "^5.1.2"
+  }
+}

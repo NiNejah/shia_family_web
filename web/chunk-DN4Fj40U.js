@@ -1,0 +1,1 @@
+function o(r){let n=r.replace(/[٠-٩]/g,t=>String(t.charCodeAt(0)-1632)).replace(/[۰-۹]/g,t=>String(t.charCodeAt(0)-1776)).replace(/\D/g,``);return n.length===6?n:null}var e=r=>`${r.slice(0,3)} ${r.slice(3)}`;var i=r=>`${location.origin}/join/${r}`;export{i as n,o as r,e as t};

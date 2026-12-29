@@ -1,0 +1,70 @@
+name: shia_family
+
+services:
+  app:
+    build: .
+    init: true
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://quiz:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/quiz
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:3000}
+      OWNER_EMAIL: ${OWNER_EMAIL:?Set OWNER_EMAIL in .env}
+      ALLOW_INSECURE_LAN: ${ALLOW_INSECURE_LAN:-false}
+      MEDIA_DIR: /data/media
+      WEB_DIR: /app/web
+      PORT: 3000
+    ports:
+      - '${APP_BIND:-127.0.0.1}:${APP_PORT:-3000}:3000'
+    volumes:
+      - media:/data/media
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://127.0.0.1:3000/api/health']
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 20s
+
+  db:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: quiz
+      POSTGRES_DB: quiz
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - '127.0.0.1:${DB_PORT:-5432}:5432'
+    volumes:
+      # PostgreSQL 18 images keep their data in a versioned folder below this path.
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U quiz -d quiz']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Started only with: docker compose --profile https up -d
+  https:
+    image: caddy:2-alpine
+    profiles: [https]
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+
+# These volumes keep the project's first name, so that its data stays in use.
+volumes:
+  database:
+    name: quiz-platform_database
+  media:
+    name: quiz-platform_media
+  certificates:
+    name: quiz-platform_certificates
